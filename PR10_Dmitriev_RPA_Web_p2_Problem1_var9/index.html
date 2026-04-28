@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>OfficeVisit Pro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>OfficeVisit Pro</h1>
+
+    <div id="app">
+      <!-- Контейнер для сообщений -->
+      <div id="messageContainer"></div>
+
+      <!-- Форма -->
+      <div id="formContainer" class="hidden">
+        <h2>Register Visit</h2>
+
+        <label>Visitor Name</label>
+        <input id="visitorName" />
+        <div id="visitorErrorContainer"></div>
+
+        <label>Host Employee</label>
+        <input id="hostEmployee" />
+        <div id="hostErrorContainer"></div>
+
+        <label>Purpose</label>
+        <select id="purpose">
+          <option value="">Select Purpose</option>
+          <option>Meeting</option>
+          <option>Interview</option>
+          <option>Delivery</option>
+          <option>Other</option>
+        </select>
+        <div id="purposeErrorContainer"></div>
+
+        <label>Visit Date</label>
+        <input id="visitDate" type="text" placeholder="YYYY-MM-DD" />
+        <div id="dateErrorContainer"></div>
+
+        <button id="registerBtn"></button>
+      </div>
+
+      <!-- Таблица и элементы управления -->
+      <div id="tableContainer" class="hidden">
+        <h2>Visits</h2>
+
+        <div id="tableControls">
+          <label for="filterPurpose">Filter by Purpose</label>
+          <select id="filterPurpose">
+            <option value="All">All</option>
+            <option value="Meeting">Meeting</option>
+            <option value="Interview">Interview</option>
+            <option value="Delivery">Delivery</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <label for="searchVisitor">Search by Visitor</label>
+          <input type="text" id="searchVisitor" placeholder="Search..." />
+
+          <button id="approveBtn" disabled>Approve Visit</button>
+          <button id="cancelBtn" disabled>Cancel Visit</button>
+
+          <div id="loadingMessage" class="hidden">Loading...</div>
+        </div>
+
+        <table id="visitsTable">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Visitor</th>
+              <th>Host</th>
+              <th>Date</th>
+              <th>Purpose</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+
+        <div id="noVisitsMessage" class="hidden">No visits found</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

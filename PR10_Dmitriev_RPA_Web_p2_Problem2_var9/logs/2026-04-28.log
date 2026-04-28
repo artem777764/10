@@ -1,0 +1,164 @@
+2026-04-28T15:24:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:24:38+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\b7d31f61-0667-4e4d-b9ff-7a72c2372e7c\bot_828.py
+2026-04-28T15:24:51+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:26:13+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:26:17+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\9ca3cb77-f62a-4bef-9b2d-655fbcaa2c00\bot_828.py
+2026-04-28T15:26:29+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:27:04+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:27:08+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\c83015ad-7553-417d-bb8b-90b693124583\bot_828.py
+2026-04-28T15:27:20+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\c83015ad-7553-417d-bb8b-90b693124583\bot_828.py Ошибка: The element is not visible
+2026-04-28T15:27:21+0300 Окно выполнения: Процесс 1: ERROR:  ["The element is not visible"]
+2026-04-28T15:27:31+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:27:58+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:28:02+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\04c010ee-7306-4e80-9934-deb7a0b1ad6e\bot_828.py
+2026-04-28T15:28:14+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\04c010ee-7306-4e80-9934-deb7a0b1ad6e\bot_828.py Ошибка: The element is not visible
+2026-04-28T15:28:14+0300 Окно выполнения: Процесс 1: ERROR:  ["The element is not visible"]
+2026-04-28T15:28:21+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:29:45+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:29:49+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1a46c1cf-8dbb-407b-9966-21c861bd8b33\bot_828.py
+2026-04-28T15:30:01+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1a46c1cf-8dbb-407b-9966-21c861bd8b33\bot_828.py Ошибка: The element is not visible
+2026-04-28T15:30:01+0300 Окно выполнения: Процесс 1: ERROR:  ["The element is not visible"]
+2026-04-28T15:30:05+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:31:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:31:53+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\5f65cdba-7ca3-4df0-acca-dc4222f0ccdb\bot_828.py
+2026-04-28T15:32:32+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:40:27+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:40:31+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1a60536a-5e8d-4c03-af3f-d7f018d698ad\bot_828.py
+2026-04-28T15:40:59+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1a60536a-5e8d-4c03-af3f-d7f018d698ad\bot_828.py
+2026-04-28T15:40:59+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:45:46+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:45:50+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\8966a6eb-f2cb-42d4-8406-ab8b8890238a\bot_828.py
+2026-04-28T15:46:00+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\8966a6eb-f2cb-42d4-8406-ab8b8890238a\bot_828.py Ошибка: '№'
+2026-04-28T15:46:01+0300 Окно выполнения: Процесс 1: ERROR:  ["'№'"]
+2026-04-28T15:46:09+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:48:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:48:04+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\9a992069-c050-4560-a198-84d315c82a05\bot_828.py
+2026-04-28T15:48:23+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:48:46+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:48:50+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\c8959bdb-79f9-450a-addd-bc83c1dc975c\bot_828.py
+2026-04-28T15:49:08+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:49:53+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:49:57+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\090ef799-040e-420d-8d81-b05ca53dfe61\bot_828.py
+2026-04-28T15:50:13+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:52:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:52:10+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\6b1b3a55-685f-4667-900a-150d95c81412\bot_828.py
+2026-04-28T15:52:18+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:59:01+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T15:59:05+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\7af14d25-5ff1-4553-a72b-7302e268f974\bot_828.py
+2026-04-28T15:59:35+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\7af14d25-5ff1-4553-a72b-7302e268f974\bot_828.py
+2026-04-28T15:59:38+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:00:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:00:53+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1dd53c84-913b-493e-8150-0626af59b357\bot_828.py
+2026-04-28T16:01:27+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1dd53c84-913b-493e-8150-0626af59b357\bot_828.py
+2026-04-28T16:01:29+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:03:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:03:21+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\91c3b081-1f71-4c44-b884-374521394edf\bot_828.py
+2026-04-28T16:03:44+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\91c3b081-1f71-4c44-b884-374521394edf\bot_828.py
+2026-04-28T16:03:44+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:06:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:06:59+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\c561b1a0-b08b-4cc5-8d93-31d89f7c65ba\bot_828.py
+2026-04-28T16:07:54+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\c561b1a0-b08b-4cc5-8d93-31d89f7c65ba\bot_828.py
+2026-04-28T16:07:56+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:08:02+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:08:06+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\ae0a94b9-f36b-4972-9081-d37f2326bf80\bot_828.py
+2026-04-28T16:09:13+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:09:16+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:09:21+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\46770ef6-4b54-499d-bdab-70a55db46ebc\bot_828.py
+2026-04-28T16:09:30+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:09:41+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:09:45+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1b461f79-ac24-462f-9c08-69f800d53c52\bot_828.py
+2026-04-28T16:10:04+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1b461f79-ac24-462f-9c08-69f800d53c52\bot_828.py
+2026-04-28T16:10:07+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:10:09+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:10:13+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\cddc31ab-4f52-40d6-af4f-eb00d6ee6617\bot_828.py
+2026-04-28T16:10:28+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\cddc31ab-4f52-40d6-af4f-eb00d6ee6617\bot_828.py
+2026-04-28T16:10:28+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:13:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:13:09+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\d228030c-04a9-49f4-8561-e2a7618f5ae3\bot_828.py
+2026-04-28T16:13:23+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\d228030c-04a9-49f4-8561-e2a7618f5ae3\bot_828.py
+2026-04-28T16:13:24+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:55:09+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:55:18+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\dec412d0-a5e2-4e2a-a210-01657e296fff\bot_828.py
+2026-04-28T16:55:51+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:56:30+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:56:34+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\ddf77ef1-bf3d-4091-a83e-96fb75cadd24\bot_828.py
+2026-04-28T16:56:45+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:57:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:57:13+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\44a09b15-6263-4d5e-8e3c-e905819bd858\bot_828.py
+2026-04-28T16:57:55+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:58:03+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T16:58:07+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1b08a776-90e3-49ce-9cf6-416b211a73b0\bot_828.py
+2026-04-28T16:58:35+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\1b08a776-90e3-49ce-9cf6-416b211a73b0\bot_828.py
+2026-04-28T16:58:38+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:08:52+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:09:01+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\4c423a4b-0c55-4d3f-90ff-b1a0e8c41976\bot_828.py
+2026-04-28T17:09:17+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:11:30+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:11:34+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\bf60ea25-de2a-4238-b9cd-12588b5ac8c2\bot_828.py
+2026-04-28T17:12:10+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:12:28+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:12:32+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\b1e3a195-46d6-446a-b991-c21861859bce\bot_828.py
+2026-04-28T17:13:07+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:13:13+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:13:17+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\bc8b9991-210c-4ef7-abd4-42427050336c\bot_828.py
+2026-04-28T17:13:48+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\bc8b9991-210c-4ef7-abd4-42427050336c\bot_828.py
+2026-04-28T17:13:51+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:13:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:13:55+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\0102dc87-a030-4817-af8d-9c67cf8af558\bot_828.py
+2026-04-28T17:14:24+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\0102dc87-a030-4817-af8d-9c67cf8af558\bot_828.py
+2026-04-28T17:14:27+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:22:40+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:22:44+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\8b668d6f-32b7-4c61-8ef6-6dc1ce2ed8ef\bot_828.py
+2026-04-28T17:22:59+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:23:44+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:23:48+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\5da9afd8-0182-4e81-a7c4-daa0865e65da\bot_828.py
+2026-04-28T17:24:25+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\5da9afd8-0182-4e81-a7c4-daa0865e65da\bot_828.py Ошибка: name 'table_data_value' is not defined
+2026-04-28T17:24:26+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'table_data_value' is not defined"]
+2026-04-28T17:25:02+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:25:14+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:25:18+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\9f9843f5-0a7b-4f98-92c2-1ba03695efba\bot_828.py
+2026-04-28T17:26:02+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\9f9843f5-0a7b-4f98-92c2-1ba03695efba\bot_828.py
+2026-04-28T17:26:04+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:27:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:27:39+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\4580bf19-9e80-4330-9f35-82fc1b225e2b\bot_828.py
+2026-04-28T17:28:20+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\4580bf19-9e80-4330-9f35-82fc1b225e2b\bot_828.py
+2026-04-28T17:28:23+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:46:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:46:30+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\ab5b39a9-aefd-4065-9935-0c3c6c33a2f8\bot_828.py
+2026-04-28T17:47:28+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:48:02+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:48:06+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\2223a363-2439-4066-8760-9bae66bbaf33\bot_828.py
+2026-04-28T17:49:40+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:57:20+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T17:57:24+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\906e1319-40b3-415d-b5f1-166874975e99\bot_828.py
+2026-04-28T17:58:42+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\906e1319-40b3-415d-b5f1-166874975e99\bot_828.py
+2026-04-28T17:58:45+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:20:50+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:20:54+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\87e51933-708c-4a90-bbf1-689319b7167d\bot_828.py
+2026-04-28T18:22:28+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:22:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:22:38+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\4f0f31e3-d68b-43fb-8dd7-1659428deb23\bot_828.py
+2026-04-28T18:24:40+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\4f0f31e3-d68b-43fb-8dd7-1659428deb23\bot_828.py
+2026-04-28T18:24:42+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:26:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:26:26+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\2dceef6b-dac7-4ed7-af23-0b64413c2bc0\bot_828.py
+2026-04-28T18:28:20+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\2dceef6b-dac7-4ed7-af23-0b64413c2bc0\bot_828.py Ошибка: list index out of range
+2026-04-28T18:28:20+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-04-28T18:28:29+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:28:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:29:03+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\97e4f160-6e35-4972-aaef-a9af0b6f9d4c\bot_828.py
+2026-04-28T18:29:05+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:29:14+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:29:18+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\7ae5ed8b-b59d-491b-954a-b7bd4334ff1b\bot_828.py
+2026-04-28T18:31:47+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:33:07+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:33:11+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\f0f7bf99-db40-4146-820e-93aefb629fa7\bot_828.py
+2026-04-28T18:34:38+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\f0f7bf99-db40-4146-820e-93aefb629fa7\bot_828.py
+2026-04-28T18:34:41+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:37:28+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:37:32+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\0c9f8ada-9899-4459-b084-f47618e4a1f1\bot_828.py
+2026-04-28T18:38:37+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:39:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
+2026-04-28T18:39:04+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\3ec29f33-fd0e-40bf-a746-1173d4c8c5f2\bot_828.py
+2026-04-28T18:40:23+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\resource\3ec29f33-fd0e-40bf-a746-1173d4c8c5f2\bot_828.py
+2026-04-28T18:40:25+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\10\PR10_Dmitriev_RPA_Web_p2_Problem2_var9\process\Процесс 1.json
